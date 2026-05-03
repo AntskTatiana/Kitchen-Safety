@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_65EdakiBifA_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Безопасность на кухне</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Безопасность_на_кухне_ORG">
+    <organization identifier="Безопасность_на_кухне_ORG">
+      <title>Безопасность на кухне</title>
+      <item identifier="Безопасность_на_кухне_SCO" isvisible="true" identifierref="__65EdakiBifA_course_id_RES">
+        <title>Безопасность на кухне</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__65EdakiBifA_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5kFnPTGJZWn_80_DX1168_DY1168_CX517_CY919.jpg" />
+      <file href="mobile/5hQV6amCBdr_80_DX920_DY920_CX724_CY538.jpg" />
+      <file href="mobile/6KLGE5yxgZd_80_DX1204_DY1204_CX851_CY355.jpg" />
+      <file href="mobile/6M1hOkAkKrs_80_P_199_155_688_501_DX754_DY754_CX363_CY264.jpg" />
+      <file href="mobile/6q5C5u3lwoD_80_DX462_DY462_CX363_CY242.jpg" />
+      <file href="mobile/6UD2kRYvN21_80_P_2_118_499_500_DX504_DY504_CX263_CY264.jpg" />
+      <file href="mobile/6QH82p1OZIg_80_P_45_166_697_455_DX1852_DY1852_CX636_CY415.png" />
+      <file href="mobile/6QH82p1OZIg_80_P_788_151_697_455_DX1852_DY1852_CX636_CY415.png" />
+      <file href="mobile/6QH82p1OZIg_80_P_788_151_697_455_DX1852_DY1852_CX656_CY428.png" />
+      <file href="mobile/6QH82p1OZIg_80_P_45_166_697_455_DX1852_DY1852_CX656_CY428.png" />
+      <file href="mobile/6ZExfeun8uF_80_DX852_DY852_CX626_CY418.jpg" />
+      <file href="mobile/6AHYpyqdQwZ_80_DX668_DY668_CX350_CY212.jpg" />
+      <file href="mobile/6eptyTolQ8b_80_DX668_DY668_CX350_CY212.jpg" />
+      <file href="mobile/5yYjWoRswAm_80_P_70_56_1364_637_DX1040_DY1040_CX726_CY339.png" />
+      <file href="mobile/6Q8IbrICyNN_80_P_0_345_1024_515_DX890_DY890_CX699_CY352.jpg" />
+      <file href="mobile/5kJNaq95Yp2_80_P_160_0_1098_1122_DX1138_DY1138_CX702_CY717.png" />
+      <file href="mobile/5VykR57zThK_80_DX112_DY112_CX88_CY88.png" />
+      <file href="mobile/5jR0CP5WiQI_80_DX112_DY112_CX88_CY88.png" />
+      <file href="mobile/5d5lS3x29aS_80_DX1140_DY1140_CX896_CY717.png" />
+      <file href="mobile/6nrO1GOo5hS_80_P_30_512_1505_512_DX912_DY912_CX703_CY239.png" />
+      <file href="mobile/6nrO1GOo5hS_80_P_0_0_1501_512_DX912_DY912_CX701_CY239.png" />
+      <file href="mobile/69TRpJahalx_80_P_0_52_1536_869_DX1922_DY1922_CX1512_CY856.png" />
+      <file href="mobile/6dKfChZt5yQ_80_P_230_0_793_883_DX1920_DY1920_CX780_CY868.png" />
+      <file href="mobile/6dKfChZt5yQ_80_P_0_64_1536_723_DX1920_DY1920_CX1510_CY711.png" />
+      <file href="mobile/6PWIOj8THYS_80_P_0_0_1536_515_DX916_DY916_CX720_CY242.png" />
+      <file href="mobile/6PWIOj8THYS_80_P_45_515_1490_508_DX914_DY914_CX698_CY238.png" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5eoUteefZV4.js" />
+      <file href="html5/data/js/5hkotwFjPDc.js" />
+      <file href="html5/data/js/5jWrhQo1TOu.js" />
+      <file href="html5/data/js/5kMHsEWIio5.js" />
+      <file href="html5/data/js/5n4c2It4L4c.js" />
+      <file href="html5/data/js/5oyhU0xz7uf.js" />
+      <file href="html5/data/js/5rxuC1w1E2O.js" />
+      <file href="html5/data/js/5sVPkxg12gQ.js" />
+      <file href="html5/data/js/5W0bt0SkWFA.js" />
+      <file href="html5/data/js/5XFiM4J4aWy.js" />
+      <file href="html5/data/js/5YVbx0DIFwH.js" />
+      <file href="html5/data/js/6aCyzcm2aC3.js" />
+      <file href="html5/data/js/6aOqMd6XT22.js" />
+      <file href="html5/data/js/6esjmwWcKyO.js" />
+      <file href="html5/data/js/6h032mUiU9P.js" />
+      <file href="html5/data/js/6iKcCr1ma2I.js" />
+      <file href="html5/data/js/6MPLxqIPZZN.js" />
+      <file href="html5/data/js/6nqzJ4TRrdN.js" />
+      <file href="html5/data/js/6r1J8BNR2Ge.js" />
+      <file href="html5/data/js/6WEd9fqgv0w.js" />
+      <file href="html5/data/js/6YoXD0XdmHO.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
